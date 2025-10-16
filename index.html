@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZapaKing — Estilo que camina contigo 👟</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header>
+    <h1>ZapaKing</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#coleccion">Colección</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h2>Camina con estilo, domina las calles</h2>
+      <p>Zapatos premium diseñados para brillar en cada paso. Confort, calidad y actitud.</p>
+      <button onclick="scrollToSection('coleccion')">Ver colección</button>
+    </div>
+  </section>
+
+  <section id="coleccion" class="section">
+    <h3>Nuestra Colección</h3>
+    <div class="productos">
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Zapatilla deportiva">
+        <h4>Runner Pro</h4>
+        <p>$89.99</p>
+      </div>
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1584735174914-6b2689d4d9f8?auto=format&fit=crop&w=800&q=80" alt="Zapatilla urbana">
+        <h4>Street Legend</h4>
+        <p>$99.99</p>
+      </div>
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=80" alt="Zapatilla elegante">
+        <h4>Classic Gold</h4>
+        <p>$109.99</p>
+      </div>
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1470&q=80" alt="Zapatilla deportiva">
+        <h4>Urban Move</h4>
+        <p>$79.99</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="section sobre">
+    <h3>Sobre Nosotros</h3>
+    <p>
+      En <strong>ZapaKing</strong>, creemos que cada paso cuenta. Desde 2010 fabricamos calzado que combina tecnología, diseño y estilo.
+      Nuestra misión es inspirar confianza en cada persona que usa nuestros productos.
+    </p>
+  </section>
+
+  <section id="galeria" class="section">
+    <h3>Galería</h3>
+    <div class="galeria">
+      <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?auto=format&fit=crop&w=600&q=80" alt="Zapatillas">
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" alt="Zapatos">
+      <img src="https://images.unsplash.com/photo-1596464716121-9b83ba89a0ef?auto=format&fit=crop&w=600&q=80" alt="Deportivos">
+      <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba2?auto=format&fit=crop&w=600&q=80" alt="Tenis">
+    </div>
+  </section>
+
+  <section id="testimonios" class="section">
+    <h3>Lo que dicen nuestros clientes</h3>
+    <div class="testimonios">
+      <div class="testimonio">“Los mejores tenis que he comprado, se sienten increíbles.” – Carlos M.</div>
+      <div class="testimonio">“El diseño está brutal. Me preguntan dónde los compré cada vez.” – Ana G.</div>
+      <div class="testimonio">“Vale totalmente la pena. Calidad premium.” – Kevin R.</div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section contacto">
+    <h3>Contáctanos</h3>
+    <form>
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo" required>
+      <textarea placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>📞 contacto@zapaking.com | 📍 San Salvador</p>
+    <p>© 2025 ZapaKing. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
